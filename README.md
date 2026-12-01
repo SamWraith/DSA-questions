@@ -1211,6 +1211,7 @@
 | [0794-swim-in-rising-water](https://github.com/SamWraith/DSA-questions/tree/master/0794-swim-in-rising-water) |
 | [0907-koko-eating-bananas](https://github.com/SamWraith/DSA-questions/tree/master/0907-koko-eating-bananas) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/SamWraith/DSA-questions/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/SamWraith/DSA-questions/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/SamWraith/DSA-questions/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/SamWraith/DSA-questions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -1389,6 +1390,7 @@
 | [0900-reordered-power-of-2](https://github.com/SamWraith/DSA-questions/tree/master/0900-reordered-power-of-2) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/SamWraith/DSA-questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1018-largest-perimeter-triangle](https://github.com/SamWraith/DSA-questions/tree/master/1018-largest-perimeter-triangle) |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1240-stone-game-ii](https://github.com/SamWraith/DSA-questions/tree/master/1240-stone-game-ii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SamWraith/DSA-questions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/SamWraith/DSA-questions/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -2468,6 +2470,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SamWraith/DSA-questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/SamWraith/DSA-questions/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2415-count-the-number-of-ideal-arrays](https://github.com/SamWraith/DSA-questions/tree/master/2415-count-the-number-of-ideal-arrays) |
@@ -2519,6 +2522,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/SamWraith/DSA-questions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/SamWraith/DSA-questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/SamWraith/DSA-questions/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2324-find-triangular-sum-of-an-array) |
@@ -2725,4 +2729,20 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/SamWraith/DSA-questions/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SamWraith/DSA-questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
