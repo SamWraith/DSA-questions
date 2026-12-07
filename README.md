@@ -51,6 +51,7 @@
 | [1917-maximum-average-pass-ratio](https://github.com/SamWraith/DSA-questions/tree/master/1917-maximum-average-pass-ratio) |
 | [1975-maximum-matrix-sum](https://github.com/SamWraith/DSA-questions/tree/master/1975-maximum-matrix-sum) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SamWraith/DSA-questions/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamWraith/DSA-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2089-maximum-matrix-sum](https://github.com/SamWraith/DSA-questions/tree/master/2089-maximum-matrix-sum) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/SamWraith/DSA-questions/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2126-destroying-asteroids](https://github.com/SamWraith/DSA-questions/tree/master/2126-destroying-asteroids) |
@@ -1624,6 +1625,7 @@
 | [2075-decode-the-slanted-ciphertext](https://github.com/SamWraith/DSA-questions/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2076-sum-of-digits-of-string-after-convert](https://github.com/SamWraith/DSA-questions/tree/master/2076-sum-of-digits-of-string-after-convert) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/SamWraith/DSA-questions/tree/master/2079-delete-duplicate-folders-in-system) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamWraith/DSA-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/SamWraith/DSA-questions/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2107-find-unique-binary-string](https://github.com/SamWraith/DSA-questions/tree/master/2107-find-unique-binary-string) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/SamWraith/DSA-questions/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -2127,6 +2129,7 @@
 | [2028-the-earliest-and-latest-rounds-where-players-compete](https://github.com/SamWraith/DSA-questions/tree/master/2028-the-earliest-and-latest-rounds-where-players-compete) |
 | [2054-two-best-non-overlapping-events](https://github.com/SamWraith/DSA-questions/tree/master/2054-two-best-non-overlapping-events) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/SamWraith/DSA-questions/tree/master/2067-maximum-number-of-points-with-cost) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamWraith/DSA-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/SamWraith/DSA-questions/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/SamWraith/DSA-questions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/SamWraith/DSA-questions/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
