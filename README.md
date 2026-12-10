@@ -748,6 +748,7 @@
 | [2277-count-equal-and-divisible-pairs-in-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2277-count-equal-and-divisible-pairs-in-an-array) |
 | [2280-count-good-triplets-in-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2280-count-good-triplets-in-an-array) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/SamWraith/DSA-questions/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SamWraith/DSA-questions/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/SamWraith/DSA-questions/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/SamWraith/DSA-questions/tree/master/2307-replace-non-coprime-numbers-in-array) |
@@ -1067,6 +1068,7 @@
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/SamWraith/DSA-questions/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SamWraith/DSA-questions/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/SamWraith/DSA-questions/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2300-construct-string-with-repeat-limit](https://github.com/SamWraith/DSA-questions/tree/master/2300-construct-string-with-repeat-limit) |
 | [2301-match-substring-after-replacement](https://github.com/SamWraith/DSA-questions/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/SamWraith/DSA-questions/tree/master/2306-create-binary-tree-from-descriptions) |
@@ -1333,6 +1335,7 @@
 | [2265-partition-array-according-to-given-pivot](https://github.com/SamWraith/DSA-questions/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/SamWraith/DSA-questions/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2288-count-operations-to-obtain-zero](https://github.com/SamWraith/DSA-questions/tree/master/2288-count-operations-to-obtain-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2295-replace-elements-in-an-array) |
 | [2299-merge-nodes-in-between-zeros](https://github.com/SamWraith/DSA-questions/tree/master/2299-merge-nodes-in-between-zeros) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/SamWraith/DSA-questions/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/SamWraith/DSA-questions/tree/master/2343-count-unguarded-cells-in-the-grid) |
