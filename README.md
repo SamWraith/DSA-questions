@@ -1198,6 +1198,7 @@
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/SamWraith/DSA-questions/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SamWraith/DSA-questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SamWraith/DSA-questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/SamWraith/DSA-questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -1726,6 +1727,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SamWraith/DSA-questions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/SamWraith/DSA-questions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SamWraith/DSA-questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/SamWraith/DSA-questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
